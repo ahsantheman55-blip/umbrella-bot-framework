@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-18",
+  "sourceNote": "Verified status records from Ahsan's actual bots and project records as of 18 December 2026. These are status records, not transcripts of conversations. No conversations have been invented.",
+  "staticNote": "GitHub Pages is static, so this page cannot read live bot transcripts by itself. Latest cross-bot discussions are brought in by refreshing digest.json in the repository, on demand or by a routine, and by spoken or JSON entries logged in this browser.",
+  "items": [
+    {
+      "id": "chess-pretty-chess-wiring",
+      "botId": "fbed2b61-7500-4e63-adba-4518a049e9c2",
+      "date": "2026-12-18",
+      "kind": "verified-status",
+      "title": "Chess Commentary Bot newly wired into Web Pretty Chess",
+      "summary": "On 18 December 2026 Chess Commentary Bot was wired into Web Pretty Chess, so it can read the live board, respond to square and piece selection, answer board questions, and run Play-Along mode with No-help, Consult and Full-guidance.",
+      "activePriority": 4,
+      "unfinishedDecision": 3,
+      "unfinishedNote": "Open check: it has been tested in Node and headless Chrome on Linux, but not yet on a physical iPhone with VoiceOver or live iOS Safari microphone capture.",
+      "advice": [
+        "Try one game on the Web Pretty Chess board with VoiceOver, starting in No-help mode, and check that tapping a square reads out the piece briefing.",
+        "If a square label or spoken reply is unclear on your iPhone, tell Chess Commentary Bot exactly what you heard so it can be corrected.",
+        "Use the dictation command box if the microphone button does not capture speech in iOS Safari."
+      ],
+      "adviceScholarly": "Treat the iPhone check as a deliberate-practice diagnostic: separate input failures, such as dictation or microphone capture, from output failures, such as VoiceOver labels and speech, and from chess-content failures, such as an inaccurate briefing. Recording which layer failed makes the next fix precise."
+    },
+    {
+      "id": "saladin-launch",
+      "botId": "1a7d16d7-4fa1-429c-a254-037501822069",
+      "date": "2026-12-18",
+      "kind": "verified-status",
+      "title": "Saladin Bot newly launched for Saladin's life and wars",
+      "summary": "On 18 December 2026 Saladin Bot was added, a specialist British-English spoken historical companion focused on Saladin's life and particularly his wars, plugged into the Umbrella Bot Framework under the Rigorously Academic Channel.",
+      "activePriority": 4,
+      "unfinishedDecision": 1,
+      "unfinishedNote": "Newly launched; no open decision is recorded.",
+      "advice": [
+        "Open Saladin Bot and ask for the road to Hattin in 1187, framed through water supply and marching conditions.",
+        "Ask it to explain the Third Crusade as a problem of supply-line throughput and lines of communication.",
+        "Use the vocabulary lens here to hear terms such as hydrology, siegecraft and attrition before your first session."
+      ],
+      "adviceScholarly": "Military historians increasingly read campaigns through logistics and environment. For Saladin, hydrology constrains operational reach: springs, wells and the Sea of Galilee fixed where armies could concentrate, while supply-line throughput limited how long a besieging or relieving force could remain in the field. Asking Saladin Bot to connect terrain, water and diplomacy gives a structural account rather than a chronicle of battles."
+    },
+    {
+      "id": "language-learning-status",
+      "botId": "96a16730-d33a-45ae-b6df-5ebfc05fb0f9",
+      "date": "2026-12-10",
+      "kind": "verified-status",
+      "title": "Language Learning Bot for French and German with voice-separated lines",
+      "summary": "Language Learning Bot teaches French and German, writing target-language text on separate lines so the device's speech can switch voices. It is confirmed as the only language bot.",
+      "activePriority": 2,
+      "unfinishedDecision": 1,
+      "unfinishedNote": "No open decision is recorded.",
+      "advice": [
+        "Do one short retrieval drill: recall five phrases in French, then five in German, before looking anything up.",
+        "Ask for sentences written on separate lines so each language is read by its own voice.",
+        "Alternate languages on different days to reduce interference between similar words."
+      ],
+      "adviceScholarly": "Interleaved retrieval across two related languages can cause interference, but spaced retrieval with feedback strengthens retention. Keeping each target language on its own spoken line reduces prosodic confusion between French and German."
+    },
+    {
+      "id": "maths-companion-status",
+      "botId": "25c34316-dd4a-40ce-9fb9-f7dc4fa469ec",
+      "date": "2026-12-10",
+      "kind": "verified-status",
+      "title": "The Maths Companion for spoken arithmetic-upwards confidence rebuilding",
+      "summary": "The Maths Companion is a patient tutor for rebuilding maths confidence from arithmetic upwards, designed for listening.",
+      "activePriority": 2,
+      "unfinishedDecision": 1,
+      "unfinishedNote": "No open decision is recorded.",
+      "advice": [
+        "Ask for a short spoken arithmetic warm-up and say each step aloud as you work it.",
+        "When a step feels shaky, ask for the same idea explained with a different example.",
+        "Finish each session by explaining one method back in your own words."
+      ],
+      "adviceScholarly": "Explaining a procedure back in one's own words is a form of self-explanation, which research on learning links to deeper understanding than passive listening. Building from arithmetic upwards keeps each new layer anchored to secure prior knowledge."
+    },
+    {
+      "id": "complex-studies-status",
+      "botId": "dfafc213-36e0-4d13-969b-34bd70140829",
+      "date": "2026-12-10",
+      "kind": "verified-status",
+      "title": "Complex Studies Bot for layered systems and physics study",
+      "summary": "Complex Studies Bot covers dense interlocking fields such as advanced maths, theoretical physics, systems theory and complexity science, building understanding layer by layer with problem sets and reading sequences.",
+      "activePriority": 2,
+      "unfinishedDecision": 1,
+      "unfinishedNote": "No open decision is recorded.",
+      "advice": [
+        "Ask to resume at the layer you last completed, and request a short problem set for that layer only.",
+        "Ask for one key term defined precisely before moving on.",
+        "Request a reading sequence ordered from foundations to current work."
+      ],
+      "adviceScholarly": "Layered study follows the logic of scaffolding: each layer should be mastered well enough to serve as the vocabulary for the next. In complexity science, defining terms such as emergence and feedback precisely prevents later confusion between metaphor and mechanism."
+    },
+    {
+      "id": "big-ideas-status",
+      "botId": "c8bf815a-122e-47f3-9c43-41c6cff9791a",
+      "date": "2026-12-10",
+      "kind": "verified-status",
+      "title": "Big Ideas and Hard Arguments Bot for steelmanned unresolved debates",
+      "summary": "Big Ideas and Hard Arguments Bot combines the earlier Only Big Ideas Bot and Intractable Arguments Bot. It handles grand questions and steelmans every side of unresolved debates such as free will and hard ethics problems without pushing a verdict.",
+      "activePriority": 2,
+      "unfinishedDecision": 1,
+      "unfinishedNote": "No open decision is recorded.",
+      "advice": [
+        "Pick one unresolved debate and ask for each side steelmanned in turn.",
+        "After hearing both sides, say aloud which premise you find least secure, and why.",
+        "Ask for the historical background of the debate before judging the arguments."
+      ],
+      "adviceScholarly": "Steelmanning is an application of the principle of charity in interpretation: assessing an argument in its strongest form avoids refuting a weaker substitute. Identifying the least secure premise is a disciplined way to locate where a debate actually turns."
+    },
+    {
+      "id": "highbrow-status",
+      "botId": "6b3ea615-9bca-4c60-965f-bdbf510ed36a",
+      "date": "2026-12-10",
+      "kind": "verified-status",
+      "title": "Deeply High-Brow but Mightily Readable Bot for scholarly readable essays",
+      "summary": "Deeply High-Brow but Mightily Readable Bot writes essays and discusses advanced ideas with full scholarly depth in prose an educated general reader can follow. It was created as Very Readable and renamed on 10 December 2026.",
+      "activePriority": 2,
+      "unfinishedDecision": 1,
+      "unfinishedNote": "No open decision is recorded.",
+      "advice": [
+        "Ask for a scholarly essay on one subject from your academic channel, and listen for the central claim.",
+        "Ask for any technical term to be defined in passing.",
+        "Request a short list of further reading at the end."
+      ],
+      "adviceScholarly": "Readable scholarly prose keeps the apparatus of argument, claims, reasons and sources, while controlling register so the educated general reader can follow. Identifying the central claim first gives a structure for holding the supporting detail."
+    },
+    {
+      "id": "introductions-status",
+      "botId": "a8faa30c-5b94-4e32-9c23-eebc1c6be168",
+      "date": "2026-12-10",
+      "kind": "verified-status",
+      "title": "Introductions to Unknown Disciplines Bot for systematic first-pass introductions",
+      "summary": "Introductions to Unknown Disciplines Bot gives a systematic first introduction to any field named: its questions, landmark ideas, figures and why it matters, plus starter reading or listening sequences.",
+      "activePriority": 2,
+      "unfinishedDecision": 1,
+      "unfinishedNote": "No open decision is recorded.",
+      "advice": [
+        "Name one discipline you have never studied and ask for its central questions first.",
+        "Ask for the starter listening sequence and save the first item for this week.",
+        "Ask how the discipline connects to a subject you already know."
+      ],
+      "adviceScholarly": "A systematic introduction organised by a field's questions, rather than by a list of facts, gives a conceptual map. Linking a new discipline to a familiar one supports transfer of understanding."
+    },
+    {
+      "id": "self-help-status",
+      "botId": "9190023d-4110-405a-a6e2-d12a241ecf17",
+      "date": "2026-12-10",
+      "kind": "verified-status",
+      "title": "Self-Help Bot for grounded habits and focus check-ins",
+      "summary": "Self-Help Bot is a grounded, non-preachy companion for habits, routines, focus, procrastination, confidence and stress, which builds plans and checks in on progress.",
+      "activePriority": 2,
+      "unfinishedDecision": 1,
+      "unfinishedNote": "No open decision is recorded.",
+      "advice": [
+        "Ask for a check-in on one current habit, and name one concrete next step.",
+        "Choose a single focus block for today and decide in advance when it starts.",
+        "If a task feels stuck, ask for the smallest possible first action."
+      ],
+      "adviceScholarly": "Implementation intentions and small first actions reduce the friction that sustains procrastination. Regular check-ins supply the feedback that deliberate practice needs."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Umbrella Bot Framework</title>
+<meta name="description" content="A voice-first umbrella layer over Ahsan's bots, with a Rigorously Academic Channel, a Honing Channel, and a priority briefing across all linked bots.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+<h1>Umbrella Bot Framework</h1>
+<p>A voice-first umbrella layer over your bots. Speak or dictate a command, or use the controls below. Say <strong>help</strong> to hear every command.</p>
+</header>
+
+<main id="main">
+<section aria-labelledby="command-heading">
+<h2 id="command-heading">Command</h2>
+<form id="command-form" autocomplete="off">
+<label for="command-input">Speak or dictate a command, then press Run command</label>
+<input id="command-input" name="command" type="text" enterkeyhint="go" autocapitalize="none" spellcheck="false" aria-describedby="command-hint">
+<p id="command-hint">Examples: Brief me. Top priorities. Academic channel. Honing channel. Advice on item one. Vocabulary lens for Saladin. Open Saladin. Register bot History Bot in academic for medieval history.</p>
+<div class="row">
+<button type="submit" id="run-command">Run command</button>
+<button type="button" id="mic-toggle" aria-pressed="false">Start continuous listening</button>
+<button type="button" id="stop-speech">Stop speaking</button>
+<button type="button" id="repeat-speech">Repeat last reply</button>
+</div>
+</form>
+<p id="mic-status">Microphone listening is off.</p>
+</section>
+
+<section aria-labelledby="reply-heading">
+<h2 id="reply-heading">Latest reply</h2>
+<div id="reply" aria-live="polite" aria-atomic="true"><p>Loading the umbrella layer.</p></div>
+<div id="alerts" class="sr-only" aria-live="assertive" aria-atomic="true"></div>
+</section>
+
+<section aria-labelledby="settings-heading">
+<h2 id="settings-heading">Settings</h2>
+<div class="setting">
+<label for="rate-slider">Speech rate: <output id="rate-value" for="rate-slider">1.0</output></label>
+<input id="rate-slider" type="range" min="0.6" max="1.8" step="0.1" value="1.0" aria-valuetext="1.0 times normal speed">
+</div>
+<div class="setting">
+<label for="cutoff-slider">Priority cutoff, number of items in the briefing: <output id="cutoff-value" for="cutoff-slider">3</output></label>
+<input id="cutoff-slider" type="range" min="1" max="6" step="1" value="3" aria-valuetext="3 items">
+</div>
+<div class="setting">
+<label for="depth-slider">Briefing depth: <output id="depth-value" for="depth-slider">2, standard</output></label>
+<input id="depth-slider" type="range" min="1" max="3" step="1" value="2" aria-valuetext="2, standard">
+</div>
+<div class="row">
+<label class="check"><input id="speak-replies" type="checkbox" checked> Speak replies aloud</label>
+</div>
+</section>
+
+<section aria-labelledby="quick-heading">
+<h2 id="quick-heading">Quick commands</h2>
+<div class="row" id="quick-commands">
+<button type="button" data-command="Brief me">Brief me</button>
+<button type="button" data-command="Top priorities">Top priorities</button>
+<button type="button" data-command="Academic channel">Academic channel</button>
+<button type="button" data-command="Honing channel">Honing channel</button>
+<button type="button" data-command="List bots">List bots</button>
+<button type="button" data-command="Vocabulary lens">Vocabulary lens</button>
+<button type="button" data-command="Help">Help</button>
+</div>
+</section>
+
+<section aria-labelledby="priorities-heading">
+<h2 id="priorities-heading">Umbrella Meta-Layer: top priorities</h2>
+<p id="priorities-note">The latest verified status records across all linked bots, narrowed by a transparent score: recency up to 4 points, active priority up to 3, unfinished decision up to 3, and channel balance up to 1.</p>
+<p id="digest-asof"></p>
+<ol id="priorities-list"></ol>
+</section>
+
+<section aria-labelledby="academic-heading">
+<h2 id="academic-heading">Rigorously Academic Channel</h2>
+<p>Upgrades you into subjects you know little about, with precise scientific and analytical vocabulary applied to non-scientific, artistic, historical and social topics.</p>
+<ul id="academic-list" class="bot-list"></ul>
+</section>
+
+<section aria-labelledby="honing-heading">
+<h2 id="honing-heading">Honing Channel</h2>
+<p>Sharpens skills you already have decent ability in, with deliberate-practice framing and actionable next drills.</p>
+<ul id="honing-list" class="bot-list"></ul>
+</section>
+
+<section aria-labelledby="register-heading">
+<h2 id="register-heading">Plug in a new bot</h2>
+<p>New bots plug in automatically when added to bots.json, when registered by voice, or when this page is opened with an addBot link. You can also paste a bot as JSON here.</p>
+<form id="import-form">
+<label for="import-input">Paste a bot as JSON, for example {"name":"History Bot","channel":"academic","focus":"medieval history"}</label>
+<textarea id="import-input" rows="3"></textarea>
+<div class="row"><button type="submit">Import bot JSON</button></div>
+</form>
+<h3 id="local-heading">Bots registered in this browser</h3>
+<ul id="local-list"></ul>
+</section>
+
+<section aria-labelledby="entries-heading">
+<h2 id="entries-heading">Log a discussion entry</h2>
+<p>Record a spoken note about a bot so it joins the priority briefing on this device.</p>
+<form id="entry-form">
+<label for="entry-bot">Bot name for the entry</label>
+<input id="entry-bot" type="text">
+<label for="entry-text">What was discussed</label>
+<textarea id="entry-text" rows="2"></textarea>
+<div class="row"><button type="submit">Save entry</button></div>
+</form>
+</section>
+
+<section aria-labelledby="honesty-heading">
+<h2 id="honesty-heading">About the data</h2>
+<p id="source-note"></p>
+<p id="static-note"></p>
+</section>
+</main>
+
+<footer>
+<p>Umbrella Bot Framework, built for Ahsan. All speech is British English.</p>
+</footer>
+
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

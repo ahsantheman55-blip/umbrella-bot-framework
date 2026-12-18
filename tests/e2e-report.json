@@ -1,0 +1,170 @@
+{
+  "checks": [
+    {
+      "name": "app ready",
+      "ok": true
+    },
+    {
+      "name": "welcome spoken text",
+      "ok": true,
+      "detail": "Welcome to your Umbrella Bot Framework. Nine bots are linked across the Rigorously Academic Channel and the Honing Channel. Say brief me for your top priorities, or help to hear every command. You can speak into the command field using dictation."
+    },
+    {
+      "name": "Brief me",
+      "ok": true,
+      "detail": "Umbrella briefing for 18 December 2026. Nine bots are linked. Your top three priorities are below.Item one. Chess Commentary Bot, Honing Channel. Chess Commentary Bot newly wired into Web Pretty Chess. On 18 December 2026 Chess Commentary Bot was wired into Web Pretty Chess, so it can read the live "
+    },
+    {
+      "name": "briefing includes Chess and Saladin",
+      "ok": true
+    },
+    {
+      "name": "default cutoff shows 3 items",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "Academic channel",
+      "ok": true,
+      "detail": "Rigorously Academic Channel. This channel upgrades you into subjects you know little about, using precise scientific and analytical vocabulary for historical, artistic and social topics, such as hydro"
+    },
+    {
+      "name": "Honing channel",
+      "ok": true,
+      "detail": "Honing Channel. This channel sharpens skills you already have decent ability in, with deliberate practice and a concrete next drill each time. It holds three bots: Chess Commentary Bot, Self-Help Bot,"
+    },
+    {
+      "name": "Top priorities",
+      "ok": true,
+      "detail": "Umbrella briefing for 18 December 2026. Nine bots are linked. Your top three priorities are below.Item one. Chess Commen"
+    },
+    {
+      "name": "Advice on item one",
+      "ok": true,
+      "detail": "Item one. Chess Commentary Bot, Honing Channel. Chess Commentary Bot newly wired into Web Pretty Chess. On 18 December 2026 Chess Commentary Bot was wired into Web Pretty Chess, so it can read the live board, respond to square and piece selection, answer board questions, and run Play-Along mode with"
+    },
+    {
+      "name": "List bots",
+      "ok": true,
+      "detail": "There are nine linked bots. Rigorously Academic Channel: The Maths Companion, Complex Studies Bot, Big Ideas and Hard Arguments Bot, Deeply High-Brow but Mightily Readable Bot, Introductions to Unknown Disciplines Bot, Saladin Bot. Honing Channel: Chess Commentary Bot, Self-Help Bot, Language Learning Bot.Open Chess Commentary Bot in Grok BotWeb Pretty Chess boardOpen Self-Help Bot in Grok BotOpen Language Learning Bot in Grok BotOpen The Maths Companion in Grok BotOpen Complex Studies Bot in Grok BotOpen Big Ideas and Hard Arguments Bot in Grok BotOpen Deeply High-Brow but Mightily Readable Bot in Grok BotOpen Introductions to Unknown Disciplines Bot in Grok BotOpen Saladin Bot in Grok Bot"
+    },
+    {
+      "name": "Vocabulary lens for Saladin",
+      "ok": true,
+      "detail": "Scientific Vocabulary Lens for Saladin Bot, Rigorously Academic Channel. Hydrology. The study of the movement, distribution and availability of water, which decided where armies could camp, march and "
+    },
+    {
+      "name": "Open Saladin link",
+      "ok": true,
+      "detail": "grokbot://app/v1/agent?id=1a7d16d7-4fa1-429c-a254-037501822069"
+    },
+    {
+      "name": "Saladin listed in academic channel with link",
+      "ok": true
+    },
+    {
+      "name": "Chess links to Web Pretty Chess",
+      "ok": true
+    },
+    {
+      "name": "all 9 agent links rendered",
+      "ok": true,
+      "detail": "9"
+    },
+    {
+      "name": "Register bot via command",
+      "ok": true,
+      "detail": "Registered History Bot in the Rigorously Academic Channel. It now appears in that channel and in the Umbrella Meta-Layer priority filter. Focus: medieval history. No agent ID was given, so no direct link is attached yet."
+    },
+    {
+      "name": "registered bot appears in list bots",
+      "ok": true,
+      "detail": "There are ten linked bots. Rigorously Academic Channel: The Maths Companion, Complex Studies Bot, Big Ideas and Hard Arguments Bot, Deeply High-Brow but Mightily Readable Bot, Introductions to Unknown Disciplines Bot, Saladin Bot, History Bot. Honing Channel: Chess Commentary Bot, Self-Help Bot, Language Learning Bot.Open Chess Commentary Bot in Grok BotWeb Pretty Chess boardOpen Self-Help Bot in Grok BotOpen Language Learning Bot in Grok BotOpen The Maths Companion in Grok BotOpen Complex Studies Bot in Grok BotOpen Big Ideas and Hard Arguments Bot in Grok BotOpen Deeply High-Brow but Mightily Readable Bot in Grok BotOpen Introductions to Unknown Disciplines Bot in Grok BotOpen Saladin Bot in Grok Bot"
+    },
+    {
+      "name": "Register honing bot",
+      "ok": true,
+      "detail": "Registered Gardening Bot in the Honing Channel. It now appears in that channel and in the Umbrella Meta-Layer priority filter. Focus: pruning. No agent ID was given, so no direct link is attached yet."
+    },
+    {
+      "name": "registrations persist in localStorage",
+      "ok": true,
+      "detail": "History Bot,Gardening Bot"
+    },
+    {
+      "name": "cutoff slider to 5 shows 5 items",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "rate slider updates",
+      "ok": true
+    },
+    {
+      "name": "depth slider to scholarly adds score explanation",
+      "ok": true,
+      "detail": "ur own plan at once. Score 8.2 out of 11: recency 4.0 of 4, active priority 2.4 of 3, unfinished decision 1.8 of 3, channel balance 0.0 of 1.Open Chess Commentary Bot in Grok BotWeb Pretty Chess board"
+    },
+    {
+      "name": "Faster command",
+      "ok": true,
+      "detail": "Speech rate is now 1.5."
+    },
+    {
+      "name": "Slower command",
+      "ok": true,
+      "detail": "Speech rate is now 1.4."
+    },
+    {
+      "name": "Repeat command",
+      "ok": true,
+      "detail": "Speech rate is now 1.4."
+    },
+    {
+      "name": "registered bot persists after reload",
+      "ok": true
+    },
+    {
+      "name": "URL auto-register addBot",
+      "ok": true,
+      "detail": "The Maths Companion,Complex Studies Bot,Big Ideas and Hard Arguments Bot,Deeply High-Brow but Mightily Readable Bot,Introductions to Unknown Disciplines Bot,Saladin Bot,History Bot,Astronomy Bot"
+    },
+    {
+      "name": "JSON import plugs in bot",
+      "ok": true,
+      "detail": "Imported one bot: Poetry Bot in the Honing Channel."
+    },
+    {
+      "name": "logged entry joins digest",
+      "ok": true,
+      "detail": "Digest as of 18 December 2026. Showing 5 of 10 records."
+    },
+    {
+      "name": "no em dashes in rendered output",
+      "ok": true
+    },
+    {
+      "name": "no tables in rendered output",
+      "ok": true
+    },
+    {
+      "name": "no arrows in rendered output",
+      "ok": true
+    },
+    {
+      "name": "lang en-GB",
+      "ok": true
+    },
+    {
+      "name": "no external resources",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zero console or page errors",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "errors": []
+}

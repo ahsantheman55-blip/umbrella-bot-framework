@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-18",
+  "channels": [
+    {
+      "id": "academic",
+      "name": "Rigorously Academic Channel",
+      "purpose": "Upgrades Ahsan into subjects he knows little about, with precise scientific and analytical vocabulary applied to non-scientific, artistic, historical and social topics."
+    },
+    {
+      "id": "honing",
+      "name": "Honing Channel",
+      "purpose": "Sharpens skills Ahsan already has decent ability in, with deliberate-practice framing and actionable next drills."
+    }
+  ],
+  "bots": [
+    {
+      "id": "fbed2b61-7500-4e63-adba-4518a049e9c2",
+      "name": "Chess Commentary Bot",
+      "channel": "honing",
+      "aliases": [
+        "chess",
+        "chess commentary",
+        "commentary bot"
+      ],
+      "focus": "Spoken British chess commentary and training partner, with Play-Along gradations and board queries, wired into Web Pretty Chess.",
+      "appUrl": "https://ahsantheman55-blip.github.io/pretty-chess/",
+      "appLabel": "Web Pretty Chess board",
+      "added": "2026-12-18",
+      "vocabulary": [
+        {
+          "term": "Candidate move",
+          "definition": "A move worth examining seriously before you commit, chosen because it changes the position in a concrete way."
+        },
+        {
+          "term": "Prophylaxis",
+          "definition": "A move that prevents the opponent's plan before it can begin, rather than pursuing your own plan at once."
+        },
+        {
+          "term": "Outpost",
+          "definition": "A square, usually supported by a pawn, that an enemy pawn can no longer challenge, making it a secure post for a piece."
+        },
+        {
+          "term": "Tempo",
+          "definition": "A single unit of time measured in moves; gaining a tempo means achieving your aim while the opponent spends a move elsewhere."
+        },
+        {
+          "term": "Zugzwang",
+          "definition": "A position in which any move a player makes worsens their situation, so the obligation to move is itself the disadvantage."
+        }
+      ],
+      "drills": [
+        "Play one position in No-help mode and name your three candidate moves aloud before choosing.",
+        "After each opponent move, say in one sentence what it threatens and what it leaves undefended.",
+        "Replay a lost game and identify the single move where the evaluation turned, then explain why."
+      ]
+    },
+    {
+      "id": "9190023d-4110-405a-a6e2-d12a241ecf17",
+      "name": "Self-Help Bot",
+      "channel": "honing",
+      "aliases": [
+        "self help",
+        "selfhelp",
+        "habits"
+      ],
+      "focus": "Grounded, non-preachy companion for habits, routines, focus, procrastination, confidence and stress, which builds plans and checks in on progress.",
+      "added": "2026-12-10",
+      "vocabulary": [
+        {
+          "term": "Implementation intention",
+          "definition": "A plan stated as a condition and an action, such as after breakfast I review my list, which raises the chance the action happens."
+        },
+        {
+          "term": "Deliberate practice",
+          "definition": "Practice aimed at a specific weakness, with immediate feedback and repetition just beyond current comfort."
+        },
+        {
+          "term": "Habit loop",
+          "definition": "The repeating sequence of cue, routine and reward that keeps a behaviour going."
+        }
+      ],
+      "drills": [
+        "Pick one habit and write, or say aloud, one implementation intention for it for tomorrow.",
+        "Work in one twenty-five minute focused block on a single task, then note what interrupted you.",
+        "At the end of the day, name one thing that went well and one adjustment for tomorrow."
+      ]
+    },
+    {
+      "id": "96a16730-d33a-45ae-b6df-5ebfc05fb0f9",
+      "name": "Language Learning Bot",
+      "channel": "honing",
+      "aliases": [
+        "language",
+        "language learning",
+        "french",
+        "german",
+        "languages"
+      ],
+      "focus": "Teaches French and German, writing target-language text on separate lines so the device's speech can switch voices.",
+      "added": "2026-12-10",
+      "vocabulary": [
+        {
+          "term": "Prosody",
+          "definition": "The rhythm, stress and intonation of speech, which carry meaning beyond the words themselves."
+        },
+        {
+          "term": "Collocation",
+          "definition": "A pair or group of words that native speakers habitually use together, such as make a decision rather than do a decision."
+        },
+        {
+          "term": "Spaced retrieval",
+          "definition": "Recalling material from memory at increasing intervals, which strengthens long-term retention more than rereading."
+        },
+        {
+          "term": "Phoneme",
+          "definition": "The smallest unit of sound that distinguishes one word from another in a language."
+        }
+      ],
+      "drills": [
+        "Recall ten French nouns from memory, then check them, and repeat the ones you missed tomorrow.",
+        "Listen to one German sentence, pause, and repeat it aloud, matching the rhythm rather than only the words.",
+        "Describe your morning in five sentences in French, then in five sentences in German."
+      ]
+    },
+    {
+      "id": "25c34316-dd4a-40ce-9fb9-f7dc4fa469ec",
+      "name": "The Maths Companion",
+      "channel": "academic",
+      "aliases": [
+        "maths",
+        "maths companion",
+        "mathematics",
+        "math"
+      ],
+      "focus": "Patient tutor for rebuilding maths confidence from arithmetic upwards, designed for listening.",
+      "added": "2026-12-10",
+      "vocabulary": [
+        {
+          "term": "Commutativity",
+          "definition": "The property that the order of operands does not change the result, as in three plus five equals five plus three."
+        },
+        {
+          "term": "Distributivity",
+          "definition": "The rule that multiplying a sum equals the sum of the products, as in four times twelve equals four times ten plus four times two."
+        },
+        {
+          "term": "Inverse operation",
+          "definition": "An operation that undoes another, such as subtraction undoing addition or division undoing multiplication."
+        },
+        {
+          "term": "Estimation",
+          "definition": "Finding an approximate answer by rounding, used to judge whether an exact answer is reasonable."
+        }
+      ],
+      "drills": [
+        "Work out seven times eight aloud by splitting it into seven times ten minus seven times two.",
+        "Estimate forty-nine times twenty-one, then compute it exactly and compare.",
+        "Explain in your own words why dividing by a half doubles a number."
+      ]
+    },
+    {
+      "id": "dfafc213-36e0-4d13-969b-34bd70140829",
+      "name": "Complex Studies Bot",
+      "channel": "academic",
+      "aliases": [
+        "complex studies",
+        "complexity",
+        "complex"
+      ],
+      "focus": "Dense interlocking fields such as advanced maths, theoretical physics, systems theory and complexity science, built layer by layer with problem sets and reading sequences.",
+      "added": "2026-12-10",
+      "vocabulary": [
+        {
+          "term": "Emergence",
+          "definition": "The appearance of properties in a whole system that are not present in its individual parts."
+        },
+        {
+          "term": "Feedback loop",
+          "definition": "A process in which a system's output returns as an input, reinforcing the change when positive or damping it when negative."
+        },
+        {
+          "term": "Phase transition",
+          "definition": "An abrupt change in a system's overall state when a control parameter crosses a threshold, such as water freezing."
+        },
+        {
+          "term": "Nonlinearity",
+          "definition": "A relationship in which the output is not proportional to the input, so small causes can have large effects."
+        }
+      ],
+      "drills": [
+        "Name one feedback loop in daily life and classify it as reinforcing or balancing.",
+        "Explain emergence using a crowd or a flock as the example, in under a minute.",
+        "Take one equation from your current layer and say in words what each symbol represents."
+      ]
+    },
+    {
+      "id": "c8bf815a-122e-47f3-9c43-41c6cff9791a",
+      "name": "Big Ideas and Hard Arguments Bot",
+      "channel": "academic",
+      "aliases": [
+        "big ideas",
+        "hard arguments",
+        "big ideas and hard arguments",
+        "arguments"
+      ],
+      "focus": "Grand questions such as consciousness, civilisations, the universe and deep problems in science, philosophy, history and culture, steelmanning every side of unresolved debates without pushing a verdict.",
+      "added": "2026-12-10",
+      "vocabulary": [
+        {
+          "term": "Steelman",
+          "definition": "The strongest possible version of an argument, presented more fairly than its opponents usually present it."
+        },
+        {
+          "term": "Epistemology",
+          "definition": "The branch of philosophy concerned with knowledge, its sources, and how beliefs are justified."
+        },
+        {
+          "term": "Qualia",
+          "definition": "The subjective, felt qualities of experience, such as the redness of red, central to debates about consciousness."
+        },
+        {
+          "term": "Burden of proof",
+          "definition": "The obligation on the side advancing a claim to provide reasons for it, rather than on others to disprove it."
+        }
+      ],
+      "drills": [
+        "Choose one debate and state the strongest case for each side in three sentences each.",
+        "Identify which premise in an argument carries the burden of proof, and say why.",
+        "Summarise one big idea so that a thoughtful friend with no background could follow it."
+      ]
+    },
+    {
+      "id": "6b3ea615-9bca-4c60-965f-bdbf510ed36a",
+      "name": "Deeply High-Brow but Mightily Readable Bot",
+      "channel": "academic",
+      "aliases": [
+        "high brow",
+        "highbrow",
+        "deeply high brow",
+        "readable",
+        "high brow bot"
+      ],
+      "focus": "Writes essays and discusses advanced ideas with full scholarly depth in prose an educated general reader can follow.",
+      "added": "2026-12-10",
+      "vocabulary": [
+        {
+          "term": "Historiography",
+          "definition": "The study of how historians have written about the past, including their methods, sources and assumptions."
+        },
+        {
+          "term": "Hermeneutics",
+          "definition": "The theory and practice of interpretation, especially of texts."
+        },
+        {
+          "term": "Register",
+          "definition": "The level of formality and technicality in language, chosen to suit the audience and purpose."
+        },
+        {
+          "term": "Prosody",
+          "definition": "In poetry, the patterns of rhythm, stress and sound that shape how verse is heard."
+        }
+      ],
+      "drills": [
+        "Read one essay and name its central claim in a single sentence.",
+        "Find one technical term in an essay and explain it in plain words.",
+        "Ask for a scholarly essay on a topic you care about and note which sources it cites."
+      ]
+    },
+    {
+      "id": "a8faa30c-5b94-4e32-9c23-eebc1c6be168",
+      "name": "Introductions to Unknown Disciplines Bot",
+      "channel": "academic",
+      "aliases": [
+        "introductions",
+        "unknown disciplines",
+        "introductions to unknown disciplines",
+        "disciplines"
+      ],
+      "focus": "Gives a systematic first introduction to any field he names: its questions, landmark ideas, figures and why it matters, plus starter reading or listening sequences.",
+      "added": "2026-12-10",
+      "vocabulary": [
+        {
+          "term": "Taxonomy",
+          "definition": "A systematic classification of things into ordered groups, used to organise knowledge within a discipline."
+        },
+        {
+          "term": "Paradigm",
+          "definition": "The shared framework of assumptions, methods and examples that guides work in a field at a given time."
+        },
+        {
+          "term": "Primary source",
+          "definition": "Evidence produced at the time of the events or by the original researcher, as opposed to later commentary."
+        },
+        {
+          "term": "Methodology",
+          "definition": "The systematic set of methods a discipline uses to gather and evaluate evidence."
+        }
+      ],
+      "drills": [
+        "Name one discipline you know little about and ask for its three central questions.",
+        "After an introduction, list the landmark figures in the order they appeared.",
+        "Choose the first item from a starter sequence and listen to it this week."
+      ]
+    },
+    {
+      "id": "1a7d16d7-4fa1-429c-a254-037501822069",
+      "name": "Saladin Bot",
+      "channel": "academic",
+      "aliases": [
+        "saladin",
+        "salahuddin",
+        "saladin bot"
+      ],
+      "focus": "British-English spoken historical companion focused on Saladin's life and particularly his wars: campaigns, logistics, hydrology, siegecraft, diplomacy, Hattin, Jerusalem and the Third Crusade.",
+      "added": "2026-12-18",
+      "vocabulary": [
+        {
+          "term": "Hydrology",
+          "definition": "The study of the movement, distribution and availability of water, which decided where armies could camp, march and fight in the arid Levant."
+        },
+        {
+          "term": "Supply-line throughput",
+          "definition": "The quantity of food, fodder, water and equipment that can move along a route per day, which limits how large an army can be and how long it can stay in the field."
+        },
+        {
+          "term": "Logistics",
+          "definition": "The planning and movement of supplies, transport and personnel needed to keep an army operating."
+        },
+        {
+          "term": "Siegecraft",
+          "definition": "The techniques of attacking and defending fortified places, including mining, siege engines, blockade and negotiation."
+        },
+        {
+          "term": "Attrition",
+          "definition": "Wearing an enemy down gradually through losses of men, supplies and morale rather than seeking one decisive battle."
+        },
+        {
+          "term": "Fabian strategy",
+          "definition": "Avoiding pitched battle while harassing the enemy and denying supplies, named after the Roman general Fabius Maximus."
+        },
+        {
+          "term": "Lines of communication",
+          "definition": "The routes connecting an army to its bases of supply and reinforcement."
+        }
+      ],
+      "drills": [
+        "Ask Saladin Bot how water supply shaped the campaign before Hattin in 1187.",
+        "Trace one campaign as a logistics problem: where the food, fodder and water came from.",
+        "Compare the sieges and field battles of the Third Crusade in terms of supply-line throughput."
+      ]
+    }
+  ]
+}
